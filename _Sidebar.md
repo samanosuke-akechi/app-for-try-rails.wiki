@@ -1,2 +1,2 @@
-* HOME
+* [[Home]]
   * TEST
