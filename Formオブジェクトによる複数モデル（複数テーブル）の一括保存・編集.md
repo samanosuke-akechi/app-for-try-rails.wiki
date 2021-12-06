@@ -99,4 +99,13 @@ end
 ```
 
 ## Formオブジェクトによる複数モデル（複数テーブル）による一括編集
-やったことないので、今度検証する。
+やったことないので、今度検証する。  
+
+## その他
+- Formオブジェクトの実装を学ぶために作った自分のリポジトリ  
+<a href="https://github.com/samanosuke-akechi/tagtweet" target="_blank" rel="noopener noreferrer">tagtweet</a>  
+- 本リポジトリでの確認するために作ったプルリク  
+<a href="https://github.com/samanosuke-akechi/app-for-try-rails/pull/5" target="_blank" rel="noopener noreferrer">複数モデル・複数レコードの一括保存・編集フォームの実装方法確認 #5</a>
+
+## 参考記事
+特になし  
