@@ -108,7 +108,8 @@ end
 - Formオブジェクトの実装を学ぶために作った自分のリポジトリ  
 <a href="https://github.com/samanosuke-akechi/tagtweet" target="_blank" rel="noopener noreferrer">tagtweet</a>  
 - 本リポジトリでの確認するために作ったプルリク  
-<a href="https://github.com/samanosuke-akechi/app-for-try-rails/pull/5" target="_blank" rel="noopener noreferrer">複数モデル・複数レコードの一括保存・編集フォームの実装方法確認 #5</a>
+<a href="https://github.com/samanosuke-akechi/app-for-try-rails/pull/5" target="_blank" rel="noopener noreferrer">複数モデル・複数レコードの一括保存・編集フォームの実装方法確認 #5</a>  
+また、form_withのmodelオプションの引数にformオブジェクトのインスタンスを引数として私た場合にurlの生成がうまくいかない可能性がある。その場合、formオブジェクトと同名のコントローラーを生成してルーティングを設定するなどで解消できるかは確認が必要。これが上記で書いた部分テンプレートが使えないもう一つの理由の詳細になる。
 
 ## 参考記事
 特になし  
