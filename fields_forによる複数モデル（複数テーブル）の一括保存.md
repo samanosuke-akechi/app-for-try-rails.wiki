@@ -67,9 +67,9 @@ end
 ```
 
 ### その他
-軽く確認するためにコードを書いてすぐに消してので、特にコードは残してはいない。
+軽く確認するためにコードを書いてすぐに消しているので、特にコードは残してはいない。
 
 ### 参考記事
-[【Rails】１つの入力フォームで複数テーブルにデータを保存する方法【fields_for】](https://qiita.com/koki_73/items/bc4ca80ab43e84d9704f)  
-[fields_forの上手な使い方](https://qiita.com/kouuuki/items/5daf2b5f34273d8457f7)  
-[【Rails6】form_withとfields_forのmodel・インスタンス指定方法](https://ryucoding.com/programming/rails6-form_withfields_for)
+- [【Rails】１つの入力フォームで複数テーブルにデータを保存する方法【fields_for】](https://qiita.com/koki_73/items/bc4ca80ab43e84d9704f)  
+- [fields_forの上手な使い方](https://qiita.com/kouuuki/items/5daf2b5f34273d8457f7)  
+- [【Rails6】form_withとfields_forのmodel・インスタンス指定方法](https://ryucoding.com/programming/rails6-form_withfields_for)
