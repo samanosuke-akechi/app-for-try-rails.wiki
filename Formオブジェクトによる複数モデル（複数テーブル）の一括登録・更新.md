@@ -195,6 +195,8 @@ end
 ## 参考記事
 - [【Rails6】form_withとfields_forのmodel・インスタンス指定方法](https://ryucoding.com/programming/rails6-form_withfields_for)  
 form_withとfields_forの使い方の紹介をしている。またfields_forのparamsの形を紹介している部分があり、そこは特に参考になる。  
+- [Railsで #update のできるFormObjectを作る](https://tech.actindi.net/2021/08/15/001308?utm_source=feed)  
+Formオブジェクトでのupdateの実装をしたソースコードを載せている記事  
 - [Railsドキュメント-persisted?](https://railsdoc.com/page/model_persisted_q)  
 - [【Rails】DBに保存済みかどうかをチェックするpersisted?メソッドについて簡単に解説するよ](https://techtechmedia.com/persisted-rails/)  
 Railsドキュメントには解説がないに等しいが、こちらの記事では簡単な解説が書かれている。  
